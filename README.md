@@ -1,33 +1,88 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Saltus Shop - متجر سالتوس
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/images/brand/logo.png" alt="Saltus Logo" width="200">
 </p>
 
-## About Laravel
+<p align="center">
+  <strong>Laravel Multi-Vendor Marketplace with Arabic RTL Support</strong>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## About Saltus Shop
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Saltus Shop is a comprehensive multi-vendor e-commerce marketplace built with Laravel 10, featuring full Arabic RTL support and modern design inspired by WordPress themes. The platform serves as a digital marketplace for Saltus brand products and other vendors.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Key Features
 
-## Learning Laravel
+- **Multi-Vendor Support**: Complete vendor dashboard with WCFM-style functionality
+- **Arabic RTL Layout**: Full right-to-left support with Arabic typography
+- **Modern Design**: WordPress-inspired frontend with Saltus branding
+- **Product Management**: Comprehensive product catalog with categories and images
+- **Order Management**: Complete order tracking and management system
+- **Responsive Design**: Mobile-friendly layout with Bootstrap 5
+- **Vendor Dashboard**: Full-featured dashboard for vendor management
+- **User Authentication**: Secure login and registration system
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Technology Stack
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- **Backend**: Laravel 10.x
+- **Frontend**: Bootstrap 5 RTL, Blade Templates
+- **Database**: MySQL
+- **Icons**: Font Awesome 6
+- **Typography**: Cairo Font for Arabic
+- **Styling**: Custom CSS with Saltus brand colors
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/basharagb/saltus_shop.git
+cd saltus_shop
+```
+
+2. Install dependencies
+```bash
+composer install
+npm install
+```
+
+3. Environment setup
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+4. Database setup
+```bash
+php artisan migrate
+php artisan db:seed
+```
+
+5. Start the development server
+```bash
+php artisan serve
+```
+
+## Project Structure
+
+- **Frontend Pages**: Complete Arabic e-commerce interface
+- **Vendor Dashboard**: WCFM-style vendor management at `/vendor/dashboard`
+- **Admin Panel**: Administrative interface for platform management
+- **API Routes**: RESTful API for mobile app integration
+
+## Brand Colors
+
+- Primary: `#5A022C`
+- Secondary: `#60012D`
+- Accent: `#E25695`
+
+## Contributing
+
+This is a private project for Saltus brand. For inquiries, contact the development team.
+
+## License
+
+Proprietary - All rights reserved by Saltus Company.
 
 ## Laravel Sponsors
 
