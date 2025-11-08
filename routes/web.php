@@ -17,6 +17,16 @@ use App\Http\Controllers\Vendor\DashboardController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
+// Company Pages
+Route::view('/about', 'pages.about')->name('about');
+Route::view('/contact', 'pages.contact')->name('contact');
+Route::view('/orders', 'pages.orders')->name('orders');
+Route::view('/terms', 'pages.terms')->name('terms');
+Route::view('/privacy', 'pages.privacy')->name('privacy');
+Route::view('/delivery', 'pages.delivery')->name('delivery');
+Route::view('/return', 'pages.return')->name('return');
+Route::view('/cancellation', 'pages.cancellation')->name('cancellation');
+
 // Vendor Dashboard Routes
 Route::prefix('vendor')->name('vendor.')->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
