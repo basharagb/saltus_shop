@@ -284,10 +284,10 @@
                         <a class="nav-link fw-bold px-3" href="{{ route('home') }}" style="color: white;">الرئيسية</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">المتجر</a>
+                        <a class="nav-link px-3" href="{{ route('shop') }}" style="color: rgba(255,255,255,0.9);">المتجر</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">المتاجر</a>
+                        <a class="nav-link px-3" href="{{ route('stores') }}" style="color: rgba(255,255,255,0.9);">المتاجر</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link px-3" href="{{ route('about') }}" style="color: rgba(255,255,255,0.9);">العلامة التجارية</a>

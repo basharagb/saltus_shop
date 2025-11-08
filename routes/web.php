@@ -17,6 +17,10 @@ use App\Http\Controllers\Vendor\DashboardController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
+// Shop Pages
+Route::view('/shop', 'pages.shop')->name('shop');
+Route::view('/stores', 'pages.stores')->name('stores');
+
 // Company Pages
 Route::view('/about', 'pages.about')->name('about');
 Route::view('/contact', 'pages.contact')->name('contact');
