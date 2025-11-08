@@ -3,9 +3,9 @@
 @section('title', 'متجر سالتوس - رواد التسوق الإلكتروني منذ 2015')
 
 @section('content')
-<!-- Hero Slider Section -->
-<section class="hero-slider">
-    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+<!-- Main Hero Slider -->
+<section class="hero-slider" style="background: #000; position: relative; overflow: hidden;">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
         <div class="carousel-indicators">
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
@@ -13,71 +13,103 @@
             <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
         </div>
         <div class="carousel-inner">
+            <!-- Slide 1: MacBook Pro Style -->
             <div class="carousel-item active">
-                <div class="hero-section" style="background: linear-gradient(rgba(90, 2, 44, 0.8), rgba(96, 1, 45, 0.8)), url('{{ asset('images/sliders/homev6-slider-01-1.jpg') }}') center/cover;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d1b69 50%, #6f42c1 100%); min-height: 500px; position: relative;">
                     <div class="container">
-                        <div class="row align-items-center min-vh-50">
-                            <div class="col-lg-8">
-                                <h1 class="display-4 fw-bold mb-4">مرحباً بك في متجر سالتوس</h1>
-                                <p class="lead mb-4">نحن في متجر سالتوس نسعى دائماً لبناء ثقة حقيقية بين متجرنا والعميل. رواد في عالم التسوق الإلكتروني منذ عام 2015.</p>
-                                <div class="d-flex gap-3">
-                                    <a href="#categories" class="btn btn-saltus btn-lg">تصفح المنتجات</a>
-                                    <a href="#featured" class="btn btn-outline-light btn-lg">المنتجات المميزة</a>
+                        <div class="row align-items-center" style="min-height: 500px;">
+                            <div class="col-lg-6">
+                                <div class="hero-content text-white">
+                                    <p class="text-uppercase text-warning mb-2" style="font-size: 0.9rem; letter-spacing: 2px;">MACBOOKPRO</p>
+                                    <h1 class="display-3 fw-bold mb-4" style="line-height: 1.1;">جميع الأنظمة المتطورة.</h1>
+                                    <p class="lead mb-4" style="font-size: 1.1rem; opacity: 0.9;">شريحة Apple M1 تمنح MacBook Pro مقاس 13 بوصة سرعة وقوة تفوق التصور.</p>
+                                    <div class="d-flex gap-3">
+                                        <button class="btn btn-light btn-lg px-4 py-2" style="background: rgba(255,255,255,0.9); color: #333; border: none;">اشتري الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                    </div>
                                 </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="{{ asset('images/products/single-product-1-1-1.jpg') }}" alt="MacBook Pro" class="img-fluid" style="max-height: 350px; transform: rotate(-15deg); filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            
+            <!-- Slide 2: iPad Style -->
             <div class="carousel-item">
-                <div class="hero-section" style="background: linear-gradient(rgba(96, 1, 45, 0.8), rgba(226, 86, 149, 0.8)), url('{{ asset('images/sliders/homev6-slider2-1.jpg') }}') center/cover;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #000 0%, #1a1a2e 50%, #16213e 100%); min-height: 500px;">
                     <div class="container">
-                        <div class="row align-items-center min-vh-50">
-                            <div class="col-lg-8">
-                                <h1 class="display-4 fw-bold mb-4">شركة أردنية بامتياز</h1>
-                                <p class="lead mb-4">حاصلة على التراخيص اللازمة للاحتراف والعمل في مجال البيع والتسويق الإلكتروني من المؤسسة العامة للغذاء والدواء.</p>
-                                <div class="d-flex gap-3">
-                                    <a href="#about" class="btn btn-saltus btn-lg">اعرف المزيد</a>
-                                    <a href="#contact" class="btn btn-outline-light btn-lg">تواصل معنا</a>
+                        <div class="row align-items-center" style="min-height: 500px;">
+                            <div class="col-lg-6">
+                                <div class="hero-content text-white">
+                                    <p class="text-uppercase text-info mb-2" style="font-size: 0.9rem; letter-spacing: 2px;">IPAD PRO</p>
+                                    <h1 class="display-3 fw-bold mb-4">حاسوبك التالي ليس حاسوباً.</h1>
+                                    <p class="lead mb-4" style="opacity: 0.9;">قوة وأداء لا محدود في تصميم رفيع ومحمول.</p>
+                                    <div class="d-flex gap-3">
+                                        <button class="btn btn-info btn-lg px-4 py-2">استكشف الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                    </div>
                                 </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="{{ asset('images/products/1-16-1.jpg') }}" alt="iPad Pro" class="img-fluid" style="max-height: 350px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            
+            <!-- Slide 3: Phone Style -->
             <div class="carousel-item">
-                <div class="hero-section" style="background: linear-gradient(rgba(226, 86, 149, 0.8), rgba(90, 2, 44, 0.8)), url('{{ asset('images/sliders/homev6-slider3-1.jpg') }}') center/cover;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #0f0f23 0%, #2d1b69 50%, #5a2d91 100%); min-height: 500px;">
                     <div class="container">
-                        <div class="row align-items-center min-vh-50">
-                            <div class="col-lg-8">
-                                <h1 class="display-4 fw-bold mb-4">نعمل في جميع أنحاء العالم</h1>
-                                <p class="lead mb-4">تسهيل عملية الحصول على المنتجات والخدمات للعميل في أي قارة أو دولة في العالم.</p>
-                                <div class="d-flex gap-3">
-                                    <a href="#shipping" class="btn btn-saltus btn-lg">سياسة التوصيل</a>
-                                    <a href="#products" class="btn btn-outline-light btn-lg">تسوق الآن</a>
+                        <div class="row align-items-center" style="min-height: 500px;">
+                            <div class="col-lg-6">
+                                <div class="hero-content text-white">
+                                    <p class="text-uppercase text-success mb-2" style="font-size: 0.9rem; letter-spacing: 2px;">SMARTPHONE</p>
+                                    <h1 class="display-3 fw-bold mb-4">انطلق بسرعة البرق.</h1>
+                                    <p class="lead mb-4" style="opacity: 0.9;">أحدث التقنيات في راحة يدك.</p>
+                                    <div class="d-flex gap-3">
+                                        <button class="btn btn-success btn-lg px-4 py-2">استكشف الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                    </div>
                                 </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="{{ asset('images/products/1-4-1-1.jpg') }}" alt="Smartphone" class="img-fluid" style="max-height: 350px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            
+            <!-- Slide 4: Saltus Brand -->
             <div class="carousel-item">
-                <div class="hero-section" style="background: linear-gradient(rgba(90, 2, 44, 0.8), rgba(226, 86, 149, 0.8)), url('{{ asset('images/sliders/homev6-slider4-1.jpg') }}') center/cover;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, var(--saltus-primary) 0%, var(--saltus-secondary) 50%, var(--saltus-accent) 100%); min-height: 500px;">
                     <div class="container">
-                        <div class="row align-items-center min-vh-50">
-                            <div class="col-lg-8">
-                                <h1 class="display-4 fw-bold mb-4">جودة وكفاءة معتمدة</h1>
-                                <p class="lead mb-4">حاصلون على دروع وجوائز تدل على كفاءة منتجاتنا وإرضاء العميل أحد أساسيات العمل لدينا.</p>
-                                <div class="d-flex gap-3">
-                                    <a href="#quality" class="btn btn-saltus btn-lg">ضمان الجودة</a>
-                                    <a href="#awards" class="btn btn-outline-light btn-lg">الجوائز والشهادات</a>
+                        <div class="row align-items-center" style="min-height: 500px;">
+                            <div class="col-lg-6">
+                                <div class="hero-content text-white">
+                                    <p class="text-uppercase mb-2" style="font-size: 0.9rem; letter-spacing: 2px;">SALTUS</p>
+                                    <h1 class="display-3 fw-bold mb-4">رواد التسوق الإلكتروني.</h1>
+                                    <p class="lead mb-4" style="opacity: 0.9;">منذ عام 2015 ونحن نقدم أفضل المنتجات بأعلى معايير الجودة.</p>
+                                    <div class="d-flex gap-3">
+                                        <button class="btn btn-light btn-lg px-4 py-2" style="color: var(--saltus-primary);">تسوق الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                    </div>
                                 </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="{{ asset('images/brand/logo.png') }}" alt="Saltus" class="img-fluid" style="max-height: 200px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+        
         <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon"></span>
         </button>
@@ -167,12 +199,12 @@
     </div>
 </section>
 
-<!-- Featured Products Section -->
-<section id="featured" class="py-5 bg-light">
+<!-- Today's Popular Picks -->
+<section id="featured" class="py-5">
     <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="fw-bold">المنتجات المميزة</h2>
-            <p class="text-muted">اكتشف أفضل العروض والمنتجات المختارة بعناية</p>
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold mb-0">اختيارات اليوم الشائعة</h2>
+            <a href="#" class="text-decoration-none">عرض جميع المنتجات <i class="fas fa-arrow-left ms-2"></i></a>
         </div>
         
         <div class="row g-4">
@@ -206,25 +238,30 @@
                 </div>
             </div>
             @empty
-            <!-- Sample products with real images -->
-            <div class="col-lg-3 col-md-4 col-sm-6">
-                <div class="card product-card h-100">
-                    <img src="{{ asset('images/products/1-1.jpeg') }}" class="card-img-top" alt="منتج سالتوس المميز" style="height: 200px; object-fit: cover;">
-                    <div class="card-body">
-                        <h6 class="card-title">منتج سالتوس المميز</h6>
-                        <p class="card-text text-muted small">منتج عالي الجودة مرخص من المؤسسة العامة للغذاء والدواء</p>
+            <!-- Sample products with modern design -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="product-card-modern position-relative">
+                    <div class="product-image-container position-relative overflow-hidden" style="height: 250px; background: #f8f9fa; border-radius: 15px;">
+                        <span class="badge bg-danger position-absolute" style="top: 10px; right: 10px; z-index: 2;">خصم</span>
+                        <img src="{{ asset('images/products/1-1.jpeg') }}" class="w-100 h-100" alt="منتج سالتوس المميز" style="object-fit: cover; border-radius: 15px;">
+                        <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.1); opacity: 0; transition: all 0.3s;">
+                            <div class="btn-group">
+                                <button class="btn btn-light btn-sm me-2" title="إضافة للمقارنة"><i class="fas fa-exchange-alt"></i></button>
+                                <button class="btn btn-light btn-sm" title="عرض سريع"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info mt-3">
+                        <h6 class="fw-bold mb-1">منتج سالتوس المميز</h6>
+                        <p class="text-muted small mb-2">منتج عالي الجودة مرخص من المؤسسة العامة للغذاء والدواء</p>
                         <div class="d-flex justify-content-between align-items-center">
                             <div>
-                                <span class="price text-saltus">299 ر.س</span>
-                                <span class="original-price small">350 ر.س</span>
+                                <span class="fw-bold text-dark fs-5">299 ر.س</span>
+                                <span class="text-muted text-decoration-line-through small">350 ر.س</span>
                             </div>
-                            <div class="btn-group btn-group-sm">
-                                <button class="btn btn-saltus btn-sm" title="إضافة للسلة">
-                                    <i class="fas fa-cart-plus"></i>
-                                </button>
-                                <button class="btn btn-outline-danger btn-sm" title="إضافة للمفضلة">
-                                    <i class="fas fa-heart"></i>
-                                </button>
+                            <div class="product-actions">
+                                <button class="btn btn-outline-secondary btn-sm me-1" title="إضافة للمفضلة"><i class="fas fa-heart"></i></button>
+                                <button class="btn btn-primary btn-sm" title="إضافة للسلة"><i class="fas fa-cart-plus"></i></button>
                             </div>
                         </div>
                     </div>
@@ -398,8 +435,25 @@
             @endforelse
         </div>
         
-        <div class="text-center mt-5">
-            <a href="#" class="btn btn-primary btn-lg">عرض جميع المنتجات</a>
+        <!-- New Arrival Banner -->
+        <div class="row mt-5">
+            <div class="col-lg-8">
+                <div class="text-center">
+                    <a href="#" class="btn btn-primary btn-lg">عرض جميع المنتجات</a>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="new-arrival-banner text-center position-relative">
+                    <p class="text-uppercase mb-2" style="font-size: 0.8rem; letter-spacing: 1px; opacity: 0.9;">وصل حديثاً</p>
+                    <h3 class="fw-bold mb-2">Galaxy Tab S7+</h3>
+                    <p class="mb-3" style="opacity: 0.9;">اكتشف Galaxy Tab الجديد</p>
+                    <div class="d-flex justify-content-center gap-2">
+                        <button class="btn btn-light btn-sm">اشتري الآن</button>
+                        <button class="btn btn-outline-light btn-sm">اعرف المزيد</button>
+                    </div>
+                    <img src="{{ asset('images/products/1-16-1.jpg') }}" alt="Galaxy Tab S7+" class="position-absolute" style="bottom: -20px; left: -20px; width: 120px; opacity: 0.3; z-index: 1;">
+                </div>
+            </div>
         </div>
     </div>
 </section>
