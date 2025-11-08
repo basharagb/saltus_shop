@@ -154,6 +154,40 @@
             color: white !important;
         }
         
+        /* Additional Utility Classes */
+        .text-saltus {
+            color: var(--saltus-primary) !important;
+        }
+        
+        .btn-saltus {
+            background-color: var(--saltus-primary);
+            border-color: var(--saltus-primary);
+            color: white;
+        }
+        
+        .btn-saltus:hover {
+            background-color: var(--saltus-secondary);
+            border-color: var(--saltus-secondary);
+            color: white;
+        }
+        
+        .bg-saltus {
+            background-color: var(--saltus-primary) !important;
+        }
+        
+        /* Product Card Modern Styles */
+        .product-card-modern:hover .product-overlay {
+            opacity: 1 !important;
+        }
+        
+        .product-card-modern .product-image-container {
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card-modern:hover .product-image-container {
+            transform: translateY(-2px);
+        }
+        
         .category-card {
             transition: transform 0.3s ease;
             border: none;
