@@ -15,7 +15,7 @@
         <div class="carousel-inner">
             <!-- Slide 1: MacBook Pro Style -->
             <div class="carousel-item active">
-                <div class="hero-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d1b69 50%, #6f42c1 100%); min-height: 500px; position: relative;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, var(--saltus-primary) 50%, var(--saltus-secondary) 100%); min-height: 500px; position: relative;">
                     <div class="container">
                         <div class="row align-items-center" style="min-height: 500px;">
                             <div class="col-lg-6">
@@ -24,8 +24,8 @@
                                     <h1 class="display-3 fw-bold mb-4" style="line-height: 1.1;">جميع الأنظمة المتطورة.</h1>
                                     <p class="lead mb-4" style="font-size: 1.1rem; opacity: 0.9;">شريحة Apple M1 تمنح MacBook Pro مقاس 13 بوصة سرعة وقوة تفوق التصور.</p>
                                     <div class="d-flex gap-3">
-                                        <button class="btn btn-light btn-lg px-4 py-2" style="background: rgba(255,255,255,0.9); color: #333; border: none;">اشتري الآن</button>
-                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                        <button class="btn btn-light btn-lg px-4 py-2" style="background: rgba(255,255,255,0.95); color: var(--saltus-primary); border: none; font-weight: 600;">اشتري الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2" style="border-color: rgba(255,255,255,0.8); font-weight: 500;">اعرف المزيد</button>
                                     </div>
                                 </div>
                             </div>
@@ -39,7 +39,7 @@
             
             <!-- Slide 2: iPad Style -->
             <div class="carousel-item">
-                <div class="hero-slide" style="background: linear-gradient(135deg, #000 0%, #1a1a2e 50%, #16213e 100%); min-height: 500px;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #000 0%, var(--saltus-secondary) 50%, var(--saltus-accent) 100%); min-height: 500px;">
                     <div class="container">
                         <div class="row align-items-center" style="min-height: 500px;">
                             <div class="col-lg-6">
@@ -48,8 +48,8 @@
                                     <h1 class="display-3 fw-bold mb-4">حاسوبك التالي ليس حاسوباً.</h1>
                                     <p class="lead mb-4" style="opacity: 0.9;">قوة وأداء لا محدود في تصميم رفيع ومحمول.</p>
                                     <div class="d-flex gap-3">
-                                        <button class="btn btn-info btn-lg px-4 py-2">استكشف الآن</button>
-                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                        <button class="btn btn-lg px-4 py-2" style="background: var(--saltus-accent); color: white; border: none; font-weight: 600;">استكشف الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2" style="border-color: rgba(255,255,255,0.8); font-weight: 500;">اعرف المزيد</button>
                                     </div>
                                 </div>
                             </div>
@@ -63,7 +63,7 @@
             
             <!-- Slide 3: Phone Style -->
             <div class="carousel-item">
-                <div class="hero-slide" style="background: linear-gradient(135deg, #0f0f23 0%, #2d1b69 50%, #5a2d91 100%); min-height: 500px;">
+                <div class="hero-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, var(--saltus-accent) 50%, var(--saltus-primary) 100%); min-height: 500px;">
                     <div class="container">
                         <div class="row align-items-center" style="min-height: 500px;">
                             <div class="col-lg-6">
@@ -72,8 +72,8 @@
                                     <h1 class="display-3 fw-bold mb-4">انطلق بسرعة البرق.</h1>
                                     <p class="lead mb-4" style="opacity: 0.9;">أحدث التقنيات في راحة يدك.</p>
                                     <div class="d-flex gap-3">
-                                        <button class="btn btn-success btn-lg px-4 py-2">استكشف الآن</button>
-                                        <button class="btn btn-outline-light btn-lg px-4 py-2">اعرف المزيد</button>
+                                        <button class="btn btn-lg px-4 py-2" style="background: var(--saltus-primary); color: white; border: none; font-weight: 600;">استكشف الآن</button>
+                                        <button class="btn btn-outline-light btn-lg px-4 py-2" style="border-color: rgba(255,255,255,0.8); font-weight: 500;">اعرف المزيد</button>
                                     </div>
                                 </div>
                             </div>
