@@ -124,6 +124,36 @@
             50% { transform: scale(1.1); opacity: 0.8; }
         }
         
+        /* Navigation Improvements */
+        .navbar-nav .nav-link {
+            transition: all 0.3s ease;
+            border-radius: 4px;
+            margin: 0 2px;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            background-color: rgba(255,255,255,0.1);
+            color: white !important;
+        }
+        
+        .dropdown-menu {
+            border: none;
+            margin-top: 8px;
+        }
+        
+        .dropdown-item {
+            transition: all 0.3s ease;
+        }
+        
+        .dropdown-item:hover {
+            background-color: var(--saltus-primary);
+            color: white;
+        }
+        
+        .dropdown-item:hover i {
+            color: white !important;
+        }
+        
         .category-card {
             transition: transform 0.3s ease;
             border: none;
@@ -165,7 +195,7 @@
 </head>
 <body>
     <!-- Top Header -->
-    <div class="top-header" style="background: linear-gradient(135deg, var(--saltus-purple), var(--saltus-purple-dark)); padding: 15px 0;">
+    <div class="top-header" style="background: linear-gradient(135deg, var(--saltus-primary), var(--saltus-secondary)); padding: 15px 0;">
         <div class="container">
             <div class="row align-items-center">
                 <!-- Logo -->
@@ -225,22 +255,22 @@
     </div>
     
     <!-- Main Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, var(--saltus-primary), var(--saltus-secondary)); padding: 10px 0;">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: #8B1538; padding: 12px 0;">
         <div class="container">
             <!-- Categories Dropdown -->
             <div class="dropdown me-4">
-                <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                <button class="btn btn-outline-light dropdown-toggle d-flex align-items-center" type="button" data-bs-toggle="dropdown" style="border-radius: 5px; padding: 8px 16px;">
                     <i class="fas fa-bars me-2"></i>تسوق حسب الفئات
                 </button>
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">الهواتف المحمولة</a></li>
-                    <li><a class="dropdown-item" href="#">أجهزة الكمبيوتر</a></li>
-                    <li><a class="dropdown-item" href="#">الأجهزة اللوحية</a></li>
-                    <li><a class="dropdown-item" href="#">السماعات</a></li>
-                    <li><a class="dropdown-item" href="#">الكاميرات</a></li>
-                    <li><a class="dropdown-item" href="#">الأجهزة المنزلية</a></li>
+                <ul class="dropdown-menu" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-mobile-alt me-2 text-primary"></i>الهواتف المحمولة</a></li>
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-laptop me-2 text-success"></i>أجهزة الكمبيوتر</a></li>
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-tablet-alt me-2 text-info"></i>الأجهزة اللوحية</a></li>
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-headphones me-2 text-warning"></i>السماعات</a></li>
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-camera me-2 text-danger"></i>الكاميرات</a></li>
+                    <li><a class="dropdown-item py-2" href="#"><i class="fas fa-home me-2 text-secondary"></i>الأجهزة المنزلية</a></li>
                     <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">جميع الفئات</a></li>
+                    <li><a class="dropdown-item py-2 fw-bold" href="#"><i class="fas fa-th-large me-2"></i>جميع الفئات</a></li>
                 </ul>
             </div>
             
@@ -251,38 +281,38 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item">
-                        <a class="nav-link fw-bold" href="{{ route('home') }}">الرئيسية</a>
+                        <a class="nav-link fw-bold px-3" href="{{ route('home') }}" style="color: white;">الرئيسية</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">المتجر</a>
+                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">المتجر</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">المتاجر</a>
+                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">المتاجر</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ route('about') }}">العلامة التجارية</a>
+                        <a class="nav-link px-3" href="{{ route('about') }}" style="color: rgba(255,255,255,0.9);">العلامة التجارية</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">المفضلة</a>
+                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">المفضلة</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">السلة</a>
+                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">السلة</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">حسابي</a>
+                        <a class="nav-link px-3" href="#" style="color: rgba(255,255,255,0.9);">حسابي</a>
                     </li>
                 </ul>
                 
                 <!-- Quick Links -->
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link text-warning fw-bold" href="#">عروض اليوم</a>
+                        <a class="nav-link fw-bold px-3" href="#" style="color: #FFD700;">عروض اليوم</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-info fw-bold" href="#">آيباد</a>
+                        <a class="nav-link fw-bold px-3" href="#" style="color: #87CEEB;">آيباد</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-success fw-bold" href="#">الهواتف المحمولة</a>
+                        <a class="nav-link fw-bold px-3" href="#" style="color: #98FB98;">الهواتف المحمولة</a>
                     </li>
                 </ul>
             </div>
